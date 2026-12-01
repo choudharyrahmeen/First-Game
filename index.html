@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050505">
+    <meta name="description" content="BEHIND THE DARK — a first-person survival horror game. Four nights. Five keys. Something is waiting in the darkness.">
+    <link rel="icon" type="image/svg+xml" href="./assets/behind-the-dark.svg">
+    <title>BEHIND THE DARK</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="game.css">
+
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <div class="menu">
+        <h1><img class="brand-logo menu-brand" src="./assets/behind-the-dark.svg" alt="BEHIND THE DARK" width="1000" height="150"></h1>
+        <p>Something is waiting in the darkness...</p>
+
+        <button onclick="startGame()">NEW GAME</button>
+
+        <button id="continueBtn" onclick="continueGame()" hidden>
+            CONTINUE
+        </button>
+
+        <button onclick="openSettings()">SETTINGS</button>
+        <button onclick="exitGame()">EXIT GAME</button>
+    </div>
+
+    <script type="module" src="game.js"></script>
+</body>
+</html>
+
